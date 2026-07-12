@@ -1,0 +1,39 @@
+#CICLO MENU OPCIONES
+
+while True:
+    print("1. Para promediar tres numeros, 2. para verificar grupo social, 3. para salir.\n")
+    num=int(input("Ingrese una opcion: (1-3)\n"))
+
+
+#PROMEDIAR (NUM = 1 )
+    if num==1:
+        print(f"Ha seleccionado promediar.")
+        n1 = int(input("Ingrese el primer numero\n"))
+        n2 = int(input("Ingrese el segundo numero\n"))
+        n3 = int(input("Ingrese el tercer numero\n"))
+        suma = n1 + n2 + n3
+        promedio = (suma) / 3
+        if promedio <= 6:
+            print(f"El promedio es menor a 7, es {promedio}\n")
+        else: 
+            print(f"El promedio es mayor a 7, es {promedio}\n")
+
+
+
+#EDADES (NUM = 2 )
+    if num==2:
+        print("Has elegido verificar edades.\n")
+        edad=int(input("Ingresa una edad.\n"))
+        if edad<18:
+            print(f"No es mayoria de edad.\n")
+        elif edad<=64:
+            print(f"Es la mayoria de edad.\n")
+        else:
+            print("La edad es jubilado.\n")
+
+
+
+#SALIR DEL MENU (NUM = 3) [BREAK]
+    if num==3:
+        print("Saliendo...")
+        break
